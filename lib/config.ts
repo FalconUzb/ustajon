@@ -1,6 +1,6 @@
 export const CHATGPT_CONFIG = {
   // Replace with your actual OpenAI API key
-  API_KEY: process.env.OPENAI_API_KEY || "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",
+  API_KEY: process.env.OPENAI_API_KEY,
   MODEL: "gpt-4",
   MAX_TOKENS: 1500,
   TEMPERATURE: 0.7,
